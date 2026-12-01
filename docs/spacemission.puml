@@ -1,0 +1,21 @@
+@startuml
+class Food{
+}
+
+class Tool{}
+
+class Container<T>{}
+
+
+class InMemorySupplyRepository
+
+interface SupplyRepository
+
+class MissionService{
+}
+
+class ConsoleView{}
+
+ConsoleView --> MissionService
+
+@enduml
