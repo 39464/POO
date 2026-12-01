@@ -1,4 +1,4 @@
-package es.upm.etsisi.herencia;
+package es.upm.etsisi.poo.herencia;
 
 public abstract class Dispositivo {
 

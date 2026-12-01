@@ -1,11 +1,9 @@
-package es.upm.etsisi.tema1;
-import es.upm.etsisi.tema1.Coche;
-import es.upm.etsisi.tema1.Game;
+package es.upm.etsisi.poo.tema1;
 
 import java.util.HashSet;
 import java.util.Set;
 
-import static es.upm.etsisi.tema1.Difficulty.HARD;
+import static es.upm.etsisi.poo.tema1.Difficulty.HARD;
 
 public class App {
     public static void main(String[] args){

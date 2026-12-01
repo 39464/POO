@@ -1,4 +1,4 @@
-package es.upm.etsisi.completo;
+package es.upm.etsisi.poo.completo;
 
 import java.util.ArrayList;
 

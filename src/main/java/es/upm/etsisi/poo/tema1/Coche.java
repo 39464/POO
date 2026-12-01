@@ -1,4 +1,4 @@
-package es.upm.etsisi.tema1;
+package es.upm.etsisi.poo.tema1;
 
 public class Coche {
 
